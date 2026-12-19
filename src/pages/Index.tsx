@@ -99,15 +99,21 @@ const Index = () => {
             {[
               {
                 period: "Jan 2025 - Apr 2025",
-                role: "SDE Intern",
+                role: "Software Engineer Intern",
                 company: "Yash Metals",
                 desc: "Built a real-time equipment downtime monitoring dashboard and implemented SQL-backed workflows to evaluate efficiency."
               },
               {
-                period: "May 2025 - Present",
-                role: "IT Business Analyst",
-                company: "Yash Metals",
-                desc: "Driving requirement analysis and process alignment for MES implementations. Leading documentation of API configuration workflows for SAP integration."
+                period: "May 2025 - Sep 2025",
+                role: "Business Analyst",
+                company: "PalmInfotech",
+                desc: "Led requirement analysis, stakeholder alignment, and workflow documentation to bridge business goals with technical delivery."
+              },
+              {
+                period: "Jan 2026 - Apr 2026",
+                role: "Business Analyst",
+                company: "SSM Infotech",
+                desc: "Drove process optimization, functional specifications, and API workflow documentation to streamline operational systems."
               }
             ].map((exp, idx, arr) => (
               <div key={idx} className="flex-1 relative pl-10 md:pl-0 md:pt-16 group">
