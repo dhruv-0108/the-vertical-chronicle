@@ -25,7 +25,7 @@ const About = () => {
               I build bridges between <span className="text-white/50">business needs</span> and <span className="text-white/50">technical execution.</span>
             </h1>
             <p className="text-xl md:text-2xl text-white/80 font-medium leading-relaxed max-w-2xl">
-              I'm an IT Business Analyst and Developer who thrives at the intersection of product strategy, user experience, and systems architecture.
+              I'm a Business Analyst and Developer who thrives at the intersection of product strategy, user experience, and systems architecture.
             </p>
           </div>
         </div>
@@ -45,7 +45,7 @@ const About = () => {
             </div>
             <div className="space-y-6 text-white/70 font-medium leading-relaxed text-lg">
               <p>
-                Currently, I'm working as an <strong className="text-white">IT Business Analyst at Yash Metals</strong>, where I drive requirement analysis and process alignment for manufacturing execution systems (MES). 
+                Currently, I'm working as a <strong className="text-white">Business Analyst at SSM Infotech</strong>, driving process optimization, functional specifications, and workflow documentation. Previously, I worked as a <strong className="text-white">Business Analyst at PalmInfotech</strong> and started my career as a <strong className="text-white">Software Engineer Intern at Yash Metals</strong>.
               </p>
               <p>
                 My background in Software Engineering gives me a unique advantage: I don't just gather requirements, I understand the technical constraints and possibilities. I specialize in standardizing workflows, API documentation, and using AI tools to accelerate operational delivery.

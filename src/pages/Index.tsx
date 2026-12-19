@@ -76,8 +76,8 @@ const Index = () => {
             </h1>
 
             <div className="space-y-3 text-lg md:text-xl font-medium text-white/70 tracking-tight w-full max-w-4xl text-left">
-              <p><span className="text-white/40 font-bold tracking-wider text-xs md:text-sm mr-3 uppercase">Currently →</span> IT Business Analyst @ Yash Metals</p>
-              <p><span className="text-white/40 font-bold tracking-wider text-xs md:text-sm mr-3 uppercase">Previously →</span> SDE Intern @ Yash Metals</p>
+              <p><span className="text-white/40 font-bold tracking-wider text-xs md:text-sm mr-3 uppercase">Currently →</span> Business Analyst @ SSM Infotech</p>
+              <p><span className="text-white/40 font-bold tracking-wider text-xs md:text-sm mr-3 uppercase">Previously →</span> Business Analyst @ PalmInfotech · Software Engineer Intern @ Yash Metals</p>
               <p><span className="text-white/40 font-bold tracking-wider text-xs md:text-sm mr-3 uppercase">Delivering →</span> Seamless Operations ☻</p>
             </div>
           </header>
